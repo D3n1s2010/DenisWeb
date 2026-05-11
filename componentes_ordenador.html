@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía Completa de Componentes del Ordenador</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            text-align: center;
+            padding: 30px;
+            border-bottom: 5px solid #667eea;
+        }
+        h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        nav {
+            background: rgba(0, 0, 0, 0.9);
+            padding: 15px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        nav li {
+            margin: 0 15px;
+        }
+        nav a {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #fff;
+        }
+        section {
+            background: white;
+            margin: 20px;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+        }
+        h2 {
+            color: #667eea;
+            border-bottom: 3px solid #764ba2;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            font-size: 2.2em;
+        }
+        h3 {
+            color: #764ba2;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+        .image-card {
+            background: #f8f9fa;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .image-card:hover {
+            transform: translateY(-5px);
+        }
+        .image-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+        .image-card p {
+            padding: 15px;
+            text-align: center;
+            font-weight: bold;
+            color: #333;
+        }
+        .full-width-img {
+            width: 100%;
+            max-height: 400px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        .component-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        .component-item {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        .component-item h4 {
+            margin-bottom: 10px;
+            font-size: 1.3em;
+        }
+        .step {
+            background: #f0f0f0;
+            padding: 20px;
+            margin: 15px 0;
+            border-left: 5px solid #667eea;
+            border-radius: 5px;
+        }
+        .step h4 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+        .warning {
+            background: #fff3cd;
+            border-left: 5px solid #ffc107;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>📱 Guía Completa de Componentes del Ordenador</h1>
+        <p>Aprende sobre cada pieza de tu computadora con imágenes detalladas</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#placa-base">Placa Base</a></li>
+            <li><a href="#componentes">Componentes</a></li>
+            <li><a href="#conectores">Conectores</a></li>
+            <li><a href="#perifericos">Periféricos</a></li>
+            <li><a href="#montaje">Montaje</a></li>
+        </ul>
+    </nav>
+
+    <!-- SECCIÓN: PLACA BASE -->
+    <section id="placa-base">
+        <h2>1. La Placa Base (Motherboard)</h2>
+        
+        <p>La placa base es el componente central del ordenador. Todos los componentes se conectan a ella. Es como el "cerebro" del sistema que coordina todo.</p>
+
+        <h3>Vista General de la Placa Base</h3>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Motherboard_diagram-en.svg/800px-Motherboard_diagram-en.svg.png" alt="Diagrama de placa base" class="full-width-img">
+
+        <h3>Componentes Principales de la Placa Base</h3>
+        <div class="image-grid">
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Motherboard_Intel_D965WH.jpg/400px-Motherboard_Intel_D965WH.jpg" alt="Placa base completa">
+                <p>Placa Base Completa</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/CPU_Socket_754.jpg/400px-CPU_Socket_754.jpg" alt="Socket del procesador">
+                <p>Socket del Procesador</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Laptop_DDR3_RAM_Memory.jpg/400px-Laptop_DDR3_RAM_Memory.jpg" alt="Ranuras RAM">
+                <p>Ranuras de RAM</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/SSD_SATA.jpg/400px-SSD_SATA.jpg" alt="Conector SATA">
+                <p>Conectores SATA</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/PCI-E_x16_Slot.jpg/400px-PCI-E_x16_Slot.jpg" alt="Ranura PCIe">
+                <p>Ranura PCIe (Tarjeta Gráfica)</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Capacitors_on_a_motherboard.jpg/400px-Capacitors_on_a_motherboard.jpg" alt="Capacitores">
+                <p>Capacitores y Componentes</p>
+            </div>
+        </div>
+
+        <h3>Partes Identificables de la Placa Base</h3>
+        <div class="component-list">
+            <div class="component-item">
+                <h4>🔌 Socket CPU</h4>
+                <p>Donde se inserta el procesador. Tipos: Intel LGA, AMD AM4, etc.</p>
+            </div>
+            <div class="component-item">
+                <h4>💾 Ranuras RAM</h4>
+                <p>Generalmente 2-4 ranuras DDR4 o DDR5 para memoria RAM.</p>
+            </div>
+            <div class="component-item">
+                <h4>🖥️ Ranura PCIe</h4>
+                <p>Para tarjetas de expansión: GPU, tarjetas de sonido, etc.</p>
+            </div>
+            <div class="component-item">
+                <h4>💾 Conectores SATA</h4>
+                <p>Para discos duros y unidades SSD.</p>
+            </div>
+            <div class="component-item">
+                <h4>🔋 Batería CMOS</h4>
+                <p>Mantiene la configuración de BIOS cuando está apagado.</p>
+            </div>
+            <div class="component-item">
+                <h4>⚡ Conectores de Poder</h4>
+                <p>Entrada de alimentación de 24 pines.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN: COMPONENTES -->
+    <section id="componentes">
+        <h2>2. Componentes Principales del Ordenador</h2>
+
+        <h3>2.1 Procesador (CPU)</h3>
+        <div class="image-grid">
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Intel_Core_i7.jpg/400px-Intel_Core_i7.jpg" alt="Intel Core i7">
+                <p>Intel Core i7</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/AMD_Ryzen_5000.jpg/400px-AMD_Ryzen_5000.jpg" alt="AMD Ryzen">
+                <p>AMD Ryzen Processor</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/CPU_with_heatsink.jpg/400px-CPU_with_heatsink.jpg" alt="CPU con disipador">
+                <p>CPU con Disipador Instalado</p>
+            </div>
+        </div>
+        <p>El procesador es el "cerebro" del ordenador. Realiza todos los cálculos y procesa la información. Las principales marcas son Intel y AMD.</p>
+
+        <h3>2.2 Memoria RAM</h3>
+        <div class="image-grid">
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Laptop_DDR3_RAM_Memory.jpg/400px-Laptop_DDR3_RAM_Memory.jpg" alt="RAM DDR3">
+                <p>RAM DDR3 de Laptop</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/DDR4_RAM.jpg/400px-DDR4_RAM.jpg" alt="RAM DDR4">
+                <p>RAM DDR4 de Escritorio</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Ram_installation.jpg/400px-Ram_installation.jpg" alt="Instalación de RAM">
+                <p>Instalación de RAM en Ranura</p>
+            </div>
+        </div>
+        <p>La RAM es la memoria temporal donde se almacenan los datos que el CPU está usando. Típicamente 8GB, 16GB o 32GB. Generalmente DDR4 o DDR5.</p>
+
+        <h3>2.3 Disco Duro / SSD</h3>
+        <div class="image-grid">
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Seagate_Barracuda_7200.12.jpg/400px-Seagate_Barracuda_7200.12.jpg" alt="Disco duro HDD">
+                <p>Disco Duro Mecánico (HDD)</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/SSD_SATA.jpg/400px-SSD_SATA.jpg" alt="SSD SATA">
+                <p>SSD SATA 2.5"</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/M.2_SSD_form_factor.jpg/400px-M.2_SSD_form_factor.jpg" alt="SSD M.2 NVMe">
+                <p>SSD M.2 NVMe (Ultra Rápido)</p>
+            </div>
+        </div>
+        <p>El almacenamiento permanente. Los HDD son más baratos pero lentos. Los SSD son más rápidos y modernos. NVMe es lo más rápido actualmente.</p>
+
+        <h3>2.4 Tarjeta Gráfica (GPU)</h3>
+        <div class="image-grid">
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/NVIDIA_GeForce_RTX_2080.jpg/400px-NVIDIA_GeForce_RTX_2080.jpg" alt="NVIDIA RTX">
+                <p>NVIDIA GeForce RTX</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/AMD_Radeon_RX_GPU.jpg/400px-AMD_Radeon_RX_GPU.jpg" alt="AMD Radeon">
+                <p>AMD Radeon RX</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Graphics_Card_installed.jpg/400px-Graphics_Card_installed.jpg" alt="GPU instalada">
+                <p>Tarjeta Gráfica Instalada</p>
+            </div>
+        </div>
+        <p>Procesa gráficos y vídeo. NVIDIA (GeForce RTX) y AMD (Radeon) son los principales fabricantes. Esencial para gaming, diseño y IA.</p>
+
+        <h3>2.5 Fuente de Alimentación (PSU)</h3>
+        <div class="image-grid">
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Computer_PSU.jpg/400px-Computer_PSU.jpg" alt="Fuente ATX">
+                <p>Fuente de Alimentación ATX</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/PSU_connectors.jpg/400px-PSU_connectors.jpg" alt="Conectores PSU">
+                <p>Conectores de la Fuente</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/PSU_installed_in_case.jpg/400px-PSU_installed_in_case.jpg" alt="PSU instalada">
+                <p>Fuente Instalada en Caja</p>
+            </div>
+        </div>
+        <p>Suministra energía a todos los componentes. Las modernas son 80+ Bronze, Gold, Platinum. Típicamente 500W-1000W según componentes.</p>
+
+        <h3>2.6 Disipador / Sistema de Refrigeración</h3>
+        <div class="image-grid">
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/CPU_with_heatsink.jpg/400px-CPU_with_heatsink.jpg" alt="Disipador aire">
+                <p>Disipador de Aire (Heatsink)</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/All_in_one_liquid_cooler.jpg/400px-All_in_one_liquid_cooler.jpg" alt="Refrigeración líquida">
+                <p>Refrigeración Líquida AIO</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Case_fans.jpg/400px-Case_fans.jpg" alt="Ventiladores de caja">
+                <p>Ventiladores de Caja</p>
+            </div>
+        </div>
+        <p>Mantiene el CPU y GPU a temperaturas seguras. Disipadores de aire son más comunes y económicos. Los líquidos son mejores pero más caros.</p>
+
+        <h3>2.7 Caja / Chasis</h3>
+        <div class="image-grid">
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Computer_case_ATX.jpg/400px-Computer_case_ATX.jpg" alt="Caja ATX">
+                <p>Caja ATX Estándar</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Mini_ITX_case.jpg/400px-Mini_ITX_case.jpg" alt="Caja Mini ITX">
+                <p>Caja Compacta Mini-ITX</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Computer_case_interior.jpg/400px-Computer_case_interior.jpg" alt="Interior de caja">
+                <p>Interior de la Caja</p>
+            </div>
+        </div>
+        <p>Aloja todos los componentes. Hay varios tamaños: ATX (grande), Micro-ATX (mediano), Mini-ITX (pequeño). También hay cases gaming especiales.</p>
+    </section>
+
+    <!-- SECCIÓN: CONECTORES -->
+    <section id="conectores">
+        <h2>3. Conectores y Cableado</h2>
+        <p>Es importante conocer los diferentes conectores para instalar correctamente los componentes.</p>
+
+        <h3>3.1 Conectores Principales de la Placa Base</h3>
+        <div class="image-grid">
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Power_Connector_ATX_24pin.jpg/400px-Power_Connector_ATX_24pin.jpg" alt="Conector 24 pines">
+                <p>Conector Principal 24 Pines</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Motherboard_8pin_power.jpg/400px-Motherboard_8pin_power.jpg" alt="Conector 8 pines CPU">
+                <p>Conector Poder CPU 8 Pines</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/SATA_connector.jpg/400px-SATA_connector.jpg" alt="Conector SATA">
+                <p>Conector SATA (Datos y Poder)</p>
+            </div>
+        </div>
+
+        <h3>3.2 Conectores de Tarjeta Gráfica</h3>
+        <div class="image-grid">
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/PCIe_power_connector.jpg/400px-PCIe_power_connector.jpg" alt="Conector PCIe 6+2 pines">
+                <p>Conector PCIe 6+2 Pines (GPU)</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/PCIe_dual_power_connectors.jpg/400px-PCIe_dual_power_connectors.jpg" alt="Conectores duales PCIe">
+                <p>Conectores Duales para GPUs Potentes</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/GPU_with_power_connectors.jpg/400px-GPU_with_power_connectors.jpg" alt="GPU con conectores">
+                <p>GPU Mostrando Conectores de Poder</p>
+            </div>
+        </div>
+
+        <h3>3.3 Conectores Frontal de Caja</h3>
+        <div class="image-grid">
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/USB_connector.jpg/400px-USB_connector.jpg" alt="Conector USB">
+                <p>Conector USB Frontal</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Audio_jack.jpg/400px-Audio_jack.jpg" alt="Jack de audio">
+                <p>Conector Audio 3.5mm</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/LED_power_switch.jpg/400px-LED_power_switch.jpg" alt="Botón potencia">
+                <p>Botón Potencia y LEDs</p>
+            </div>
+        </div>
+
+        <h3>3.4 Tipos de Cables</h3>
+        <div class="image-grid">
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Molex_connector.jpg/400px-Molex_connector.jpg" alt="Cable Molex">
+                <p>Cable Molex 4 Pines (Antiguo)</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/SATA_cable.jpg/400px-SATA_cable.jpg" alt="Cable SATA">
+                <p>Cable SATA (Datos y Poder)</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Modular_power_supply_cables.jpg/400px-Modular_power_supply_cables.jpg" alt="Cables modulares">
+                <p>Cables Modulares de Fuente</p>
+            </div>
+        </div>
+
+        <h3>3.5 Puertos Externos Importantes</h3>
+        <div class="image-grid">
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/USB_Type-A_Plug.svg/400px-USB_Type-A_Plug.svg.png" alt="USB Type-A">
+                <p>Puerto USB Type-A (Estándar)</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/USB_Type-C_Plug.svg/400px-USB_Type-C_Plug.svg.png" alt="USB Type-C">
+                <p>Puerto USB Type-C (Moderno)</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/HDMI_connector.jpg/400px-HDMI_connector.jpg" alt="HDMI">
+                <p>Puerto HDMI (Vídeo/Audio)</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Ethernet_jack.jpg/400px-Ethernet_jack.jpg" alt="RJ45">
+                <p>Puerto Ethernet RJ45 (Red)</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/3.5_mm_jack.jpg/400px-3.5_mm_jack.jpg" alt="Jack 3.5mm">
+                <p>Jack Audio 3.5mm</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/DisplayPort.jpg/400px-DisplayPort.jpg" alt="DisplayPort">
+                <p>Puerto DisplayPort (Vídeo Profesional)</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN: PERIFÉRICOS -->
+    <section id="perifericos">
+        <h2>4. Periféricos (Accesorios y Entrada/Salida)</h2>
+
+        <h3>4.1 Monitor / Pantalla</h3>
+        <div class="image-grid">
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/LCD_Monitor.jpg/400px-LCD_Monitor.jpg" alt="Monitor LCD/LED">
+                <p>Monitor LCD/LED Estándar</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Gaming_Monitor.jpg/400px-Gaming_Monitor.jpg" alt="Monitor Gaming">
+                <p>Monitor Gaming (144Hz+)</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Curved_Monitor.jpg/400px-Curved_Monitor.jpg" alt="Monitor curvo">
+                <p>Monitor Curvo Ultrawide</p>
+            </div>
+        </div>
+
+        <h3>4.2 Teclado</h3>
+        <div class="image-grid">
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Mechanical_Keyboard.jpg/400px-Mechanical_Keyboard.jpg" alt="Teclado mecánico">
+                <p>Teclado Mecánico RGB</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Wireless_Keyboard.jpg/400px-Wireless_Keyboard.jpg" alt="Teclado inalámbrico">
+                <p>Teclado Inalámbrico</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Laptop_keyboard.jpg/400px-Laptop_keyboard.jpg" alt="Teclado de laptop">
+                <p>Teclado Membrana Estándar</p>
+            </div>
+        </div>
+
+        <h3>4.3 Ratón (Mouse)</h3>
+        <div class="image-grid">
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Gaming_Mouse.jpg/400px-Gaming_Mouse.jpg" alt="Ratón gaming">
+                <p>Ratón Gaming con DPI Ajustable</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Wireless_Mouse.jpg/400px-Wireless_Mouse.jpg" alt="Ratón inalámbrico">
+                <p>Ratón Inalámbrico Ergonómico</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Optical_Mouse.jpg/400px-Optical_Mouse.jpg" alt="Ratón óptico">
+                <p>Ratón Óptico Básico</p>
+            </div>
+        </div>
+
+        <h3>4.4 Auriculares / Altavoces</h3>
+        <div class="image-grid">
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Headphones.jpg/400px-Headphones.jpg" alt="Auriculares">
+                <p>Auriculares Estéreo</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Gaming_Headset.jpg/400px-Gaming_Headset.jpg" alt="Headset gaming">
+                <p>Headset Gaming con Micrófono</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Computer_Speakers.jpg/400px-Computer_Speakers.jpg" alt="Altavoces">
+                <p>Altavoces Estéreo 2.1</p>
+            </div>
+        </div>
+
+        <h3>4.5 Impresora y Dispositivos de Entrada</h3>
+        <div class="image-grid">
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Printer.jpg/400px-Printer.jpg" alt="Impresora">
+                <p>Impresora Multifunción</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Scanner.jpg/400px-Scanner.jpg" alt="Escáner">
+                <p>Escáner Plano</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Webcam.jpg/400px-Webcam.jpg" alt="Webcam">
+                <p>Cámara Web (Webcam)</p>
+            </div>
+        </div>
+
+        <h3>4.6 Almacenamiento Externo</h3>
+        <div class="image-grid">
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/USB_Flash_Drive.jpg/400px-USB_Flash_Drive.jpg" alt="Pendrive USB">
+                <p>Pendrive USB 3.0</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/External_Hard_Drive.jpg/400px-External_Hard_Drive.jpg" alt="Disco duro externo">
+                <p>Disco Duro Externo Portátil</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/External_SSD.jpg/400px-External_SSD.jpg" alt="SSD externo">
+                <p>SSD Externo Rápido</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN: MONTAJE -->
+    <section id="montaje">
+        <h2>5. Guía de Montaje Paso a Paso</h2>
+
+        <div class="warning">
+            <strong>⚠️ ADVERTENCIA IMPORTANTE:</strong>
+            <ul>
+                <li>Apaga completamente el ordenador y desconéctalo de la corriente antes de abrir</li>
+                <li>Descarga la electricidad estática tocando una parte metálica de la caja</li>
+                <li>No fuerces los componentes; deben encajar suavemente</li>
+                <li>Maneja los componentes por los bordes, no por los circuitos</li>
+                <li>Si no estás seguro, busca ayuda de un profesional</li>
+            </ul>
+        </div>
+
+        <h3>Paso 1: Preparación y Herramientas</h3>
+        <div class="step">
+            <h4>Herramientas Necesarias:</h4>
+            <div class="image-grid">
+                <div class="image-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Screwdriver_set.jpg/400px-Screwdriver_set.jpg" alt="Destornilladores">
+                    <p>Destornilladores (Phillips)</p>
+                </div>
+                <div class="image-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Anti-static_wrist_strap.jpg/400px-Anti-static_wrist_strap.jpg" alt="Pulsera antiestática">
+                    <p>Pulsera Antiestática</p>
+                </div>
+                <div class="image-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Thermal_paste.jpg/400px-Thermal_paste.jpg" alt="Pasta térmica">
+                    <p>Pasta Térmica para CPU</p>
+                </div>
+            </div>
+            <p>Necesitas muy poco. Un destornillador Phillips y una pulsera antiestática son lo básico. La pasta térmica viene a menudo pre-aplicada.</p>
+        </div>
+
+        <h3>Paso 2: Abre la Caja y Prepara el Espacio</h3>
+        <div class="step">
+            <h4>Procedimiento:</h4>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Computer_case_interior.jpg/400px-Computer_case_interior.jpg" alt="Interior de caja" class="full-width-img">
+            <ul>
+                <li>Coloca la caja en una superficie plana y estable</li>
+                <li>Retira los paneles laterales (generalmente hay tornillos en la parte trasera)</li>
+                <li>Familiarízate con el interior y los conectores de la placa base</li>
+                <li>Identifica dónde irá cada componente</li>
+            </ul>
+        </div>
+
+        <h3>Paso 3: Instala la Fuente de Alimentación (PSU)</h3>
+        <div class="step">
+            <h4>Instalación de la Fuente:</h4>
+            <div class="image-grid">
+                <div class="image-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Computer_PSU.jpg/400px-Computer_PSU.jpg" alt="Fuente PSU">
+                    <p>1. Fuente de Alimentación</p>
+                </div>
+                <div class="image-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/PSU_installed_in_case.jpg/400px-PSU_installed_in_case.jpg" alt="PSU instalada">
+                    <p>2. PSU Instalada en Caja</p>
+                </div>
+            </div>
+            <ul>
+                <li>La fuente va generalmente en la parte inferior o trasera de la caja</li>
+                <li>El ventilador debe apuntar hacia abajo (en cajas normales)</li>
+                <li>Atornilla la PSU con 4 tornillos</li>
+                <li>Asegúrate que la salida de aire esté destapada</li>
+            </ul>
+        </div>
+
+        <h3>Paso 4: Instala la Placa Base</h3>
+        <div class="step">
+            <h4>Colocación de la Motherboard:</h4>
+            <div class="image-grid">
+                <div class="image-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Motherboard_diagram-en.svg/400px-Motherboard_diagram-en.svg.png" alt="Esquema placa base">
+                    <p>1. Placa Base (vista superior)</p>
+                </div>
+                <div class="image-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Motherboard_installation.jpg/400px-Motherboard_installation.jpg" alt="Instalación motherboard">
+                    <p>2. Motherboard Instalada</p>
+                </div>
+            </div>
+            <ul>
+                <li>Coloca los "standoffs" (espaciadores) en los agujeros del chasis</li>
+                <li>Alinea la placa base con los agujeros</li>
+                <li>Atornilla con suavidad los 6-9 tornillos</li>
+                <li>No aprietes demasiado, solo hasta que esté firme</li>
+                <li>Verifica que los puertos traseros queden alineados</li>
+            </ul>
+        </div>
+
+        <h3>Paso 5: Instala el Procesador (CPU)</h3>
+        <div class="step">
+            <h4>Instalación del CPU:</h4>
+            <div class="image-grid">
+                <div class="image-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/CPU_Socket_754.jpg/400px-CPU_Socket_754.jpg" alt="Socket CPU">
+                    <p>1. Socket CPU Abierto</p>
+                </div>
+                <div class="image-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/CPU_installed_in_socket.jpg/400px-CPU_installed_in_socket.jpg" alt="CPU instalado">
+                    <p>2. CPU Instalado</p>
+                </div>
+                <div class="image-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/CPU_with_heatsink.jpg/400px-CPU_with_heatsink.jpg" alt="CPU con disipador">
+                    <p>3. CPU con Disipador</p>
+                </div>
+            </div>
+            <ul>
+                <li>Levanta la palanca del socket al máximo</li>
+                <li>Alinea el CPU con las muescas del socket (no fuerces)</li>
+                <li>Coloca el CPU gentilmente en el socket</li>
+                <li>Baja la palanca hasta que cierre con un "click"</li>
+                <li>Coloca una gota pequeña de pasta térmica en el CPU (si no viene pre-aplicada)</li>
+            </ul>
+        </div>
+
+        <h3>Paso 6: Instala el Disipador / Refrigeración</h3>
+        <div class="step">
+            <h4>Instalación del Cooler:</h4>
+            <div class="image-grid">
+                <div class="image-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/CPU_with_heatsink.jpg/400px-CPU_with_heatsink.jpg" alt="Disipador aire">
+                    <p>1. Disipador de Aire</p>
+                </div>
+                <div class="image-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/All_in_one_liquid_cooler.jpg/400px-All_in_one_liquid_cooler.jpg" alt="Cooler líquido AIO">
+                    <p>2. Cooler Líquido AIO</p>
+                </div>
+            </div>
+            <ul>
+                <li>Sigue las instrucciones específicas de tu disipador</li>
+                <li>Para disipadores de aire: coloca los brackets de soporte</li>
+                <li>Aplica pasta térmica si es necesario (capa fina uniforme)</li>
+                <li>Atornilla el disipador de forma cruzada (no aprietes demasiado)</li>
+                <li>Conecta el ventilador a la toma CPU_FAN en la placa</li>
+            </ul>
+        </div>
+
+        <h3>Paso 7: Instala la Memoria RAM</h3>
+        <div class="step">
+            <h4>Instalación de RAM:</h4>
+            <div class="image-grid">
+                <div class="image-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Laptop_DDR3_RAM_Memory.jpg/400px-Laptop_DDR3_RAM_Memory.jpg" alt="RAM stick">
+                    <p>1. RAM DDR4</p>
+                </div>
+                <div class="image-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Ram_installation.jpg/400px-Ram_installation.jpg" alt="Instalación RAM">
+                    <p>2. Instalando RAM en Ranura</p>
+                </div>
+            </div>
+            <ul>
+                <li>Abre los clips de retención en ambos lados de la ranura</li>
+                <li>Alinea la muesca de la RAM con la llave de la ranura</li>
+                <li>Inserta la RAM firmemente hasta que los clips se cierren solos con "clicks"</li>
+                <li>Verifica que esté bien encajada (debe estar al mismo nivel)</li>
+                <li>Instala todas las RAM que tengas (máximo suelen ser 4 en desktop)</li>
+            </ul>
+        </div>
+
+        <h3>Paso 8: Instala el Almacenamiento (SSD/HDD)</h3>
+        <div class="step">
+            <h4>Instalación de Discos:</h4>
+            <div class="image-grid">
+                <div class="image-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Seagate_Barracuda_7200.12.jpg/400px-Seagate_Barracuda_7200.12.jpg" alt="HDD">
+                    <p>1. Disco Duro HDD</p>
+                </div>
+                <div class="image-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/SSD_SATA.jpg/400px-SSD_SATA.jpg" alt="SSD SATA">
+                    <p>2. SSD SATA Instalado</p>
+                </div>
+                <div class="image-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/M.2_SSD_form_factor.jpg/400px-M.2_SSD_form_factor.jpg" alt="M.2 NVMe">
+                    <p>3. SSD M.2 NVMe en Ranura</p>
+                </div>
+            </div>
+            <ul>
+                <li><strong>Para SSD M.2 NVMe:</strong> Inserta en la ranura M.2 de la placa en ángulo de 30°, luego aprieta hacia abajo con un tornillo</li>
+                <li><strong>Para SSD/HDD SATA:</strong> Coloca en una bahía de 2.5" o 3.5", atornilla con suavidad (4 tornillos)</li>
+                <li>Conecta el cable de datos SATA a la placa base</li>
+                <li>Etiqueta los cables para saber cuál es cada disco</li>
+            </ul>
+        </div>
+
+        <h3>Paso 9: Instala la Tarjeta Gráfica (GPU)</h3>
+        <div class="step">
+            <h4>Instalación de Tarjeta Gráfica:</h4>
+            <div class="image-grid">
+                <div class="image-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/NVIDIA_GeForce_RTX_2080.jpg/400px-NVIDIA_GeForce_RTX_2080.jpg" alt="NVIDIA RTX">
+                    <p>1. Tarjeta Gráfica NVIDIA</p>
+                </div>
+                <div class="image-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Graphics_Card_installed.jpg/400px-Graphics_Card_installed.jpg" alt="GPU instalada">
+                    <p>2. GPU Instalada en Slot PCIe</p>
+                </div>
+                <div class="image-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/PCIe_power_connector.jpg/400px-PCIe_power_connector.jpg" alt="Conectores PCIe">
+                    <p>3. Conectores de Poder GPU</p>
+                </div>
+            </div>
+            <ul>
+                <li>Retira los "blanking brackets" (cubiertas vacías) traseros si es necesario</li>
+                <li>Alinea la tarjeta con la ranura PCIe x16</li>
+                <li>Inserta firmemente hasta que la tarjeta esté completamente dentro (sientas un "click")</li>
+                <li>Atornilla la tarjeta con los tornillos del soporte trasero</li>
+                <li>Conecta los cables de poder PCIe (6 pines o 8 pines, según la tarjeta)</li>
+            </ul>
+        </div>
+
+        <h3>Paso 10: Cableado de Poder</h3>
+        <div class="step">
+            <h4>Conexión de Cables de la PSU:</h4>
+            <div class="image-grid">
+                <div class="image-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Power_Connector_ATX_24pin.jpg/400px-Power_Connector_ATX_24pin.jpg" alt="Conector 24 pines">
+                    <p>1. Conector 24 Pines Principal</p>
+                </div>
+                <div class="image-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Motherboard_8pin_power.jpg/400px-Motherboard_8pin_power.jpg" alt="Conector 8 pines CPU">
+                    <p>2. Conector 8 Pines para CPU</p>
+                </div>
+                <div class="image-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/SATA_connector.jpg/400px-SATA_connector.jpg" alt="Conectores SATA">
+                    <p>3. Conectores SATA (Datos y Poder)</p>
+                </div>
+            </div>
+            <ul>
+                <li>Conecta el conector de 24 pines a la placa base (zona inferior derecha, generalmente)</li>
+                <li>Conecta el conector de 8 pines CPU (superior izquierda, cerca del socket)</li>
+                <li>Conecta los cables SATA a discos duros y SSD SATA</li>
+                <li>Conecta los cables PCIe a la tarjeta gráfica (si tiene slots de poder)</li>
+                <li>Conecta los ventiladores de la caja a las tomas correspondientes en la placa</li>
+                <li>Ordena los cables para mejorar la refrigeración y estética</li>
+            </ul>
+        </div>
+
+        <h3>Paso 11: Cableado Frontal</h3>
+        <div class="step">
+            <h4>Conexiones del Panel Frontal:</h4>
+            <ul>
+                <li>Busca el conector USB frontal en la parte inferior de la placa base</li>
+                <li>Conecta los puertos USB frontales y Audio</li>
+                <li>Conecta el botón Power, Reset, LED Power y LED HD (estos suelen estar en la esquina inferior de la placa)</li>
+                <li>Verifica la polaridad de los LEDs (+ y -)</li>
+                <li>Las conexiones frontal de audio pueden esperar hasta el final</li>
+            </ul>
+        </div>
+
+        <h3>Paso 12: Cierra la Caja y Prueba</h3>
+        <div class="step">
+            <h4>Finalización del Montaje:</h4>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Computer_case_interior.jpg/400px-Computer_case_interior.jpg" alt="Interior caja" class="full-width-img">
+            <ul>
+                <li>Revisa que todos los cables estén bien conectados</li>
+                <li>Verifica que no haya tornillos sueltos dentro de la caja</li>
+                <li>Cierra ambos paneles laterales y atornilla</li>
+                <li>Conecta el cable de poder a la PSU (el switch trasero debe estar en ON)</li>
+                <li>Conecta monitor, teclado y ratón a los puertos traseros</li>
+                <li>Presiona el botón de poder frontal y espera a que arranque</li>
+                <li>Si todo va bien, deberías ver la pantalla de BIOS</li>
+            </ul>
+        </div>
+
+        <h3>Paso 13: Instalación del Sistema Operativo</h3>
+        <div class="step">
+            <h4>Instalación de Windows/Linux:</h4>
+            <ul>
+                <li>Inserta el USB de instalación de Windows o Linux en un puerto USB</li>
+                <li>Reinicia el ordenador y presiona F2, F12 o Del para entrar en BIOS</li>
+                <li>Selecciona el USB como dispositivo de arranque (Boot)</li>
+                <li>Sigue el asistente de instalación</li>
+                <li>Selecciona el disco SSD/HDD para instalar el SO</li>
+                <li>Espera a que termine la instalación (puede tomar 10-20 minutos)</li>
+                <li>Instala los drivers gráficos desde la web del fabricante</li>
+            </ul>
+        </div>
+
+        <h3>Paso 14: Verificación Final</h3>
+        <div class="step">
+            <h4>Checklist de Comprobación:</h4>
+            <ul>
+                <li>✅ Todos los ventiladores giran correctamente</li>
+                <li>✅ Las temperaturas del CPU están entre 30-50°C en reposo</li>
+                <li>✅ La GPU se detecta correctamente en el Sistema</li>
+                <li>✅ RAM reconoce toda la capacidad (ej: 16GB muestra 16GB)</li>
+                <li>✅ El disco duro/SSD se detecta en BIOS y SO</li>
+                <li>✅ El audio funciona correctamente</li>
+                <li>✅ Los puertos USB frontales funcionan</li>
+                <li>✅ No hay sonidos extraños de ventiladores</li>
+            </ul>
+        </div>
+
+        <h3>Galería Completa del Proceso de Montaje</h3>
+        <div class="image-grid">
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Computer_case_ATX.jpg/400px-Computer_case_ATX.jpg" alt="Caja abierta">
+                <p>Caja Abierta y Preparada</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/PSU_installed_in_case.jpg/400px-PSU_installed_in_case.jpg" alt="PSU instalada">
+                <p>Fuente Instalada</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Motherboard_diagram-en.svg/400px-Motherboard_diagram-en.svg.png" alt="Placa instalada">
+                <p>Placa Base en Posición</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/CPU_with_heatsink.jpg/400px-CPU_with_heatsink.jpg" alt="CPU y cooler">
+                <p>CPU con Disipador</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Ram_installation.jpg/400px-Ram_installation.jpg" alt="RAM instalada">
+                <p>Memoria RAM Colocada</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/SSD_SATA.jpg/400px-SSD_SATA.jpg" alt="SSD instalado">
+                <p>Almacenamiento SSD</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Graphics_Card_installed.jpg/400px-Graphics_Card_installed.jpg" alt="GPU instalada">
+                <p>Tarjeta Gráfica Instalada</p>
+            </div>
+            <div class="image-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Computer_case_interior.jpg/400px-Computer_case_interior.jpg" alt="Interior montado">
+                <p>Ordenador Completamente Montado</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Guía Completa de Componentes del Ordenador. Todos los derechos reservados.</p>
+        <p>Información educativa para propósitos de aprendizaje</p>
+    </footer>
+</body>
+</html>
